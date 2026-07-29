@@ -20,7 +20,12 @@ export const metadata = {
   authors: [{ name: "WholCure MedHIPPA" }],
 };
 
-export default function RootLayout({ children }) {
+// TS TYPE FIX HERE ⬇️
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang="en">
       <head>
