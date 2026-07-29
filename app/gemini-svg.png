@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="faviconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1282FF" />
+      <stop offset="100%" stop-color="#00D5A8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Perfect Square Rounded Container (Matches original design) -->
+  <rect width="512" height="512" rx="128" fill="url(#faviconGrad)" />
+
+  <!-- Shield Shape -->
+  <path d="M256 120L360 170V250C360 325 300 385 256 410C212 385 152 325 152 250V170L256 120Z" fill="#EBF9FF" />
+
+  <!-- Center Cross/Plus Symbol -->
+  <path d="M236 215H276V245H306V285H276V315H236V285H206V245H236V215Z" fill="#0A1828" />
+</svg>
